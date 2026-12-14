@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page Not Found | Dr. Suhas Khaire</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#1b2a6b">
+  <!-- This page can open at any address, so links are resolved from the site root
+       (or from the project folder while the site is on github.io). -->
+  <base href="/">
+  <script>
+    if (location.hostname.endsWith('.github.io')) {
+      document.querySelector('base').href = '/' + location.pathname.split('/')[1] + '/';
+    }
+  </script>
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+  <link rel="stylesheet" href="assets/css/style.css?v=9">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="brand" aria-label="Harmony Diabetes, Thyroid &amp; Endocrine Centre – home">
+        <img src="assets/images/logo-mark.webp" alt="" width="52" height="52">
+        <span class="brand__text">
+          <span class="brand__name">Harmony</span>
+          <span class="brand__sub">Diabetes, Thyroid &amp; Endocrine Centre</span>
+        </span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Page Not Found</p>
+        <h1>Sorry, We Couldn't Find That Page</h1>
+        <p class="lead">The page may have moved. You can go to the home page, choose a treatment below or call the clinic.</p>
+        <div class="page-hero__actions">
+          <a href="index.html" class="btn btn--primary btn--lg">Go to Home Page</a>
+          <a href="tel:+917770013575" class="btn btn--ghost btn--lg">Call 77700 13575</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container article">
+        <h2>Treatments</h2>
+        <ul>
+          <li><a href="diabetes-specialist-kharadi-pune.html">Diabetes treatment</a></li>
+          <li><a href="thyroid-specialist-kharadi-pune.html">Thyroid treatment</a></li>
+          <li><a href="pcos-hormone-specialist-kharadi-pune.html">PCOS &amp; hormonal problems</a></li>
+          <li><a href="obesity-weight-management-kharadi-pune.html">Obesity &amp; weight management</a></li>
+          <li><a href="child-growth-puberty-specialist-pune.html">Child growth &amp; puberty</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>
