@@ -1,4 +1,4 @@
-# SEO checklist – drsuhaskhaire.com
+# SEO checklist – drsuhaskhaire.in
 
 ## Done on the website
 - Keyword-focused title, description and H1 on every page (doctor name, specialty, Kharadi/Pune)
@@ -10,8 +10,8 @@
 - Images compressed to WebP (about 70% smaller), descriptive alt text, mobile-friendly layout
 
 ## Domain
-All canonical/schema URLs use **https://drsuhaskhaire.com/**. If the site goes on a different domain,
-find-and-replace `https://drsuhaskhaire.com/` across all .html files, sitemap.xml and robots.txt.
+All canonical/schema URLs use **https://drsuhaskhaire.in/**. If the site goes on a different domain,
+find-and-replace `https://drsuhaskhaire.in/` across all .html files, sitemap.xml and robots.txt.
 
 ## After launch (needed to rank – cannot be done from the code)
 1. **Google Search Console:** verify the domain, submit `sitemap.xml`, request indexing of all 6 pages.

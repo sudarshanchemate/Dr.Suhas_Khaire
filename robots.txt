@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://drsuhaskhaire.com/sitemap.xml
+Sitemap: https://drsuhaskhaire.in/sitemap.xml
